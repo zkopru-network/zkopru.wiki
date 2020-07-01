@@ -1,3 +1,0 @@
-# zkopru
-
-Readme
